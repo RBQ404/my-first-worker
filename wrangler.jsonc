@@ -1,5 +1,5 @@
 {
-	"name": "my-first-worker",
+	"name": "vlnk",
 	"main": "src/index.js",
 	"compatibility_date": "2024-01-01",
 	"observability": {
